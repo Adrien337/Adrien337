@@ -4,7 +4,7 @@
 
 ---
 
-## 🧑‍💻 À propos de moi
+## À propos de moi
 
 - J'étudie la programmation à **La Manu**, à Compiègne
 - Je recherche un **stage de 420 heures**, puis une **alternance** l'année prochaine
@@ -14,7 +14,7 @@
 
 ---
 
-## 🛠️ Technologies
+## Technologies
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -25,7 +25,7 @@
 
 ---
 
-## 🚀 Projets à la une
+## Projets à la une
 
 | Projet | Description | Technologies |
 |--------|-------------|--------------|
@@ -33,7 +33,7 @@
 
 ---
 
-## 📫 Me contacter
+## Me contacter
 
 <p align="center">
   <a href="mailto:cros.adrien@proton.me">
