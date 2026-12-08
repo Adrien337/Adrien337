@@ -1,4 +1,4 @@
-<h1 align="center">Bonjour, moi c'est Adrien</h1>
+<h1 align="center">CROS Adrien</h1>
 
 <h3 align="center">Étudiant en programmation à Compiègne</h3>
 
@@ -30,6 +30,7 @@
 | Projet | Description | Technologies |
 |--------|-------------|--------------|
 | [**osu_bot**](https://github.com/Adrien337/osu_bot) | Bot pour osu! qui lit les données des fichiers `.osu` pour terminer automatiquement les beatmaps | Python |
+| [**Pas encore implémenté**](https://github.com/Adrien337/password_manager) | Gestionnaire de mots de passe en local pour gérer ses mots de passe, les exporter, les modifier, les supprimer, ... | PHP |
 
 ---
 
