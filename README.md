@@ -30,7 +30,7 @@
 | Projet | Description | Technologies |
 |--------|-------------|--------------|
 | [**osu_bot**](https://github.com/Adrien337/osu_bot) | Bot pour osu! qui lit les données des fichiers `.osu` pour terminer automatiquement les beatmaps | Python |
-| [**Minuteur**](https://github.com/Adrien337/custom_timer) | Minuteur customisé permettant d'attendre un nombre donné de temps. Peut aussi être modifié pour changer le comportement du minuteur | Python |
+| [**Minuteur**](https://github.com/Adrien337/Custom_timer) | Minuteur customisé permettant d'attendre un nombre donné de temps. Peut aussi être modifié pour changer le comportement du minuteur | Python |
 | [**Pas encore implémenté**](https://github.com/Adrien337/password_manager) | Gestionnaire de mots de passe en local pour gérer ses mots de passe, les exporter, les modifier, les supprimer, ... | PHP |
 
 ---
